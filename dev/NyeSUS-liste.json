@@ -284,6 +284,6 @@
     {"Id":"283","Beskrivelse":"Spiserom for pasienter D4","Indeks":"Spiserom for pasienter D4","Bygg":"D","Blokk":"D4","Etasje":"D4","Etasjenr":"4","Ventesone":"","Tun":"","Rom":"","Telefon":"","Kart":"D4-spiserom-pas","Info":""},
     {"Id":"284","Beskrivelse":"Spiserom for pasienter D5","Indeks":"Spiserom for pasienter D5","Bygg":"D","Blokk":"D5","Etasje":"D5","Etasjenr":"5","Ventesone":"","Tun":"","Rom":"","Telefon":"","Kart":"D5-spiserom-pas","Info":""},
     {"Id":"285","Beskrivelse":"Nytt kart 01 i versjon 1.1.3","Indeks":"Nytt kart 01 i versjon 1.1.3","Bygg":"D","Blokk":"D5","Etasje":"D5","Etasjenr":"5","Ventesone":"","Tun":"","Rom":"","Telefon":"","Kart":"NewMap01","Info":""},
-    {"Id":"286","Beskrivelse":"Nytt kart 02 i versjon 1.1.3","Indeks":"Nytt kart 02 i versjon 1.1.3","Bygg":"B","Blokk":"B2","Etasje":"B2","Etasjenr":"2","Ventesone":"","Tun":"","Rom":"","Telefon":"90583185","Kart":"NewMap02","Info":""}
+    {"Id":"286","Beskrivelse":"Nytt kart 02 i versjon 1.1.3","Indeks":"Nytt kart 02 i versjon 1.1.3","Bygg":"B","Blokk":"B2","Etasje":"B2","Etasjenr":"2","Ventesone":"","Tun":"","Rom":"","Telefon":"90583185","Kart":"NewMap02","Info":""},
+    {"Id":"287","Beskrivelse":"Nytt kart 03 i versjon 1.1.3","Indeks":"Nytt kart 03 i versjon 1.1.3","Bygg":"C","Blokk":"C3","Etasje":"C3","Etasjenr":"3","Ventesone":"","Tun":"","Rom":"","Telefon":"90583185","Kart":"NewMap02","Info":"God informasjon dette!"}
     ]
-    
